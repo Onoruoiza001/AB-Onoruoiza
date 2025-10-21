@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoWatch Control Panel</title>
+</head>
+
+<body>
+    <header>
+        <h1>Chronowatch Control Panel</h1>
+    </header>
+    <main>
+        <fieldset>
+            <legend><h2>Menu</h2></legend>
+            <nav class="sidebar">
+                <ul>
+                    <li><a href="#devices">Devices</a>
+                        <ul>
+                            <li><a href="#">Add a device</a></li>
+                            <li><a href="#">Connected devices</a></li>
+                            <li><a href="#">Remove a device</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#health-data">Health Data</a>
+                        <ul>
+                            <li><a href="#">Heart Rate</a></li>
+                            <li><a href="#">Blood Pressure</a></li>
+                            <li><a href="#">Blood Oxygen</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="fitness">Fitness and Sport</a>
+                        <ul>
+                            <li><a href="#">Wallpaper and display settings</a></li>
+                            <li><a href="#">Privacy and security settings</a></li>
+                            <li><a href="#">Device troubleshooting</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="Support">Support</a>
+                        <ul>
+                            <li>Phone: <a href="tel:0812345679">0812345679</a></li>
+                            <li>Email: <a href="mailto:chronowatch.support@gmail.com">Chrnowatch.support@gmail.com></a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Log out</a></li>
+                </ul>
+            </nav>
+            </fieldset>
+            <section id="health-data">
+                <fieldset>
+                    <legend>
+                        <h2>Live Health Summary</h2>
+                    </legend>
+                    <dl>
+                        <dt><strong>Steps Today</strong></dt>
+                        <dd>450 steps</dd>
+
+                        <dt><strong>Heart Rate</strong></dt>
+                        <dd>Low Activity Alert, Increase daily movement for better metrics</dd>
+                    </dl>
+
+                    <h3>Daily Step Goal Progress</h3>
+                    <label for="step'goal">12,000 steps (23% Complete)</label>
+                    <progress id="step-goal" value="4500" max="12000">4500/12000 steps</progress>
+                </fieldset>
+            </section>
+
+            <section id="device-config">
+                <form>
+                    <fieldset>
+                        <legend>
+                            <h2>Alert Preferences and Display</h2>
+                        </legend>
+
+                        <div>
+                            <label for="vibrate-intensity">Vibration Intensity (current: Medium)</label>
+                            <input type="range" id="vibrate-intensity" name="vibrate" min="1" max="10" value="3"
+                                aria-label="Set Vibration Intensity Level">
+                        </div>
+
+                        <div>
+                            <input type="checkbox" id="email-alerts" name="battery-warning">
+                            <label for="battery-warning">Low Battery Warning</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="battery-warning" name="batter-warning">
+                            <label for="battery-warning">Low battery warning</label>
+                        </div>
+                    </fieldset>
+                    <br>
+                    <button type="submit">Save Settings</button>
+                </form>
+            </section>
+    </main>
+</body>
+
+</html>

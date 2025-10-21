@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChronoWatch Control Panel</title>
+</head>
+
+<body>
+    <header>
+        <h1>ChronoWatch Control Panel</h1>
+    </header>
+
+    <main>
+        <nav class="sidebar">
+            <ul>
+                <li><a href="#devices">Devices</a>
+                    <ul>
+                        <li><a href="#">Add a device</a></li>
+                        <li><a href="#">Connected device</a></li>
+                        <li><a href="#">Remove a device</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#health-data">Health Data</a>
+                    <ul>
+                        <li><a href="#">Heart rate</a></li>
+                        <li><a href="#">Blood pressure</a></li>
+                        <li><a href="#">Blood oxygen</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#fitness">Fitness and Sport</a>
+                    <ul>
+                        <li><a href="#">Outdoor walking</a></li>
+                        <li><a href="#">Outdoor cycling</a></li>
+                        <li><a href="#">Calorie tracker</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#settings">Device Settings</a>
+                    <ul>
+                        <li><a href="#">Wallpaper and display settings</a></li>
+                        <li><a href="#">Privacy and security settings</a></li>
+                        <li><a href="#">Device troubleshooting</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#support">Support</a>
+                    <ul>
+                        <li>Phone: <a href="tel:08123456789">08123456789</a></li>
+                        <li>Email: <a href="mailto:chronowatch.support@gmail.com">chronowatch.support@gmail.com</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="#">Log out</a></li>
+            </ul>
+        </nav>
+        <section id="health-data">
+            <fieldset>
+                <h2>Live Health Summary</h2>
+                <dl>
+                    <dt><strong>Steps Today</strong></dt>
+                    <dd>450 steps</dd>
+
+                    <dt><strong>Heart Rate</strong></dt>
+                    <dd>168 bpm</dd>
+
+                    <dt><strong>Fitness Summary</strong></dt>
+                    <dd>Low Activity Alert. Increase daily movement for better metrics.</dd>
+                </dl>
+
+                <h3>Daily Step Goal Progress</h3>
+                <label for="step-goal">12,000 steps (3.7% Complete)</label>
+                <progress id="step-goal" value="450" max="12000">450/12000 steps</progress>
+            </fieldset>
+        </section> 
+
+        <section id="device-config">
+            <form>
+                <fieldset>
+                    <legend>Alert Preferences and Display</legend>
+
+                    <div>
+                        <label for="vibrate-intensity">Vibration Intensity (Current: Medium)</label>
+                        <input type="range" id="vibrate-intensity" name="vibrate" min="1" max="3" value="2"
+                            aria-label="Set Vibration Intensity Level">
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="email-alerts" name="email_alerts" checked>
+                        <label for="email-alerts">Enable Email Alerts</label>
+                    </div>
+
+                    <div>
+                        <input type="checkbox" id="battery-warning" name="battery_warning">
+                        <label for="battery-warning">Low Battery Warning</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit">Save Settings</button>
+            </form>
+        </section>
+
+    </main>
+    <hr>
+    <footer>
+        <p>ChronoWatch: <cite>...the time that tells</cite></p>
+        <p>Copyright &copy; 2025 ChronoTech Solutions</p>
+    </footer>
+
+</body>
+
+</html> 
